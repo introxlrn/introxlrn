@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="320" viewBox="0 0 880 320" role="img" aria-labelledby="title desc">
+  <title id="title">introxlrn</title>
+  <desc id="desc">Developer profile. Frontend, UI design, and responsive web.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1">
+      <stop stop-color="#171f1b"/>
+      <stop offset="1" stop-color="#0b100e"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#b8f77c" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#b8f77c" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent">
+      <stop stop-color="#e0ffa5"/>
+      <stop offset="1" stop-color="#9eea73"/>
+    </linearGradient>
+    <pattern id="dots" width="19" height="19" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#9dd4ae" opacity=".2"/></pattern>
+  </defs>
+  <rect x="1" y="1" width="878" height="318" rx="30" fill="url(#background)" stroke="#33483b" stroke-width="2"/>
+  <ellipse cx="712" cy="141" rx="205" ry="138" fill="url(#halo)"/>
+  <rect x="564" y="23" width="281" height="275" rx="24" fill="url(#dots)"/>
+  <path d="M48 270h784" stroke="#34473b"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+    <rect x="48" y="41" width="212" height="39" rx="19.5" fill="#25352a" stroke="#405747"/>
+    <circle cx="68" cy="60.5" r="4.5" fill="#b8f77c"/>
+    <text x="81" y="66" fill="#cfe5d2" font-size="15" letter-spacing="1.1">DEVELOPER PROFILE</text>
+    <text x="50" y="296" fill="#a5bdb0" font-size="13" letter-spacing="2">BUILD · REFINE · REPEAT</text>
+    <text x="831" y="296" text-anchor="end" fill="#a5bdb0" font-size="13" letter-spacing="2">01 / ABOUT</text>
+  </g>
+  <g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+    <text x="45" y="172" font-size="91" font-weight="800" letter-spacing="-5" fill="#f3f9f2">introxlrn<tspan fill="#b8f77c">.</tspan></text>
+    <text x="51" y="222" fill="#cfe5d2" font-size="23" font-weight="550">Frontend · UI design · Responsive web</text>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="723" cy="140" r="102" stroke="#caff9f" stroke-opacity=".24"/>
+    <circle cx="723" cy="140" r="76" stroke="#caff9f" stroke-opacity=".35" stroke-dasharray="2 8"/>
+    <rect x="672" y="89" width="102" height="102" rx="24" fill="#182a20" stroke="#6e9a71"/>
+    <path d="m708 124-20 16 20 16m30-32 20 16-20 16m-8-37-14 42" stroke="url(#accent)" stroke-width="5"/>
+    <path d="M809 58v20m-10-10h20M649 204v14m-7-7h14" stroke="#caff9f" stroke-width="2" opacity=".7"/>
+  </g>
+</svg>
