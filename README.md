@@ -4,7 +4,7 @@
 
 ### Hi, I’m introxlrn
 
-I enjoy refining the details that make a website easier to use: a login that reads clearly, navigation that stays out of the way, and a layout that still works on a small screen.
+I like frontend development and UI/UX design. I enjoy building clean, responsive websites and figuring out how to make them easier to use.
 
 | What I work with | What I pay attention to |
 | :--- | :--- |
